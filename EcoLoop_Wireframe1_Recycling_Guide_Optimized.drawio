@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" modified="2026-08-12T19:36:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="wireframe-b2-optimized" name="Wireframe 1 - Recycling Guide">
+    <mxGraphModel dx="1000" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="report_title" value="&lt;b&gt;Wireframe 1: Recycling Guide&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:12px;'&gt;BR (B.2): Dynamic Data&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="55" y="30" width="715" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="browser" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="55" y="100" width="715" height="950" as="geometry"/>
+        </mxCell>
+        <mxCell id="chrome" value="○  ○  ○     https://ecoloop.example/recycling-guide" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F4F4;strokeColor=#B0B0B0;strokeWidth=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#555555;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="70" y="115" width="685" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="logo" value="&lt;b&gt;EcoLoop Melbourne&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;spacing=8;fontSize=16;align=center;" vertex="1" parent="1">
+          <mxGeometry x="80" y="165" width="175" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="nav" value="&lt;b&gt;Home&lt;/b&gt;     &lt;b&gt;Recycling Guide&lt;/b&gt;     &lt;b&gt;Find Locations&lt;/b&gt;     &lt;b&gt;Resources&lt;/b&gt;     &lt;b&gt;My Account&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#999999;strokeWidth=1.2;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;spacing=8;align=center;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="270" y="165" width="475" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="page_title" value="&lt;b&gt;Recycling Guide&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontSize=24;align=center;" vertex="1" parent="1">
+          <mxGeometry x="95" y="240" width="620" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="subtitle" value="Search for an item to find out how it should be reused, recycled or disposed of." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontSize=13;align=center;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="115" y="285" width="580" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="search_label" value="&lt;b&gt;What item do you want to recycle?&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="120" y="350" width="585" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="search_input" value="Battery" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;spacing=8;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="120" y="390" width="430" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="search_btn" value="Search" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F2F2F2;strokeColor=#444444;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="565" y="390" width="140" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="dynamic_note" value="&lt;b&gt;Dynamic result area&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Data changes according to the item searched by the user.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#AAAAAA;dashed=1;strokeWidth=1.2;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#444444;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="120" y="465" width="585" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="result_card" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#444444;strokeWidth=1.8;" vertex="1" parent="1">
+          <mxGeometry x="120" y="545" width="585" height="335" as="geometry"/>
+        </mxCell>
+        <mxCell id="result_title" value="&lt;b&gt;Battery&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry x="145" y="565" width="350" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="badge" value="Recyclable: YES" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F2F2F2;strokeColor=#444444;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="520" y="565" width="150" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="category" value="&lt;b&gt;Category&lt;/b&gt;&lt;br/&gt;E-waste / Household hazardous waste" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#999999;strokeWidth=1.2;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;spacing=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="145" y="620" width="525" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="instructions" value="&lt;b&gt;Disposal Instructions&lt;/b&gt;&lt;br/&gt;Do not place batteries in the general recycling bin. Take them to an approved battery or e-waste collection point." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#999999;strokeWidth=1.2;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;spacing=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="145" y="700" width="525" height="92" as="geometry"/>
+        </mxCell>
+        <mxCell id="reuse" value="&lt;b&gt;Recommended Action&lt;/b&gt;&lt;br/&gt;Store used batteries safely and take them to a nearby approved recycling location." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#999999;strokeWidth=1.2;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;spacing=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="145" y="808" width="525" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="nearby_btn" value="Find Nearby Recycling Locations" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F2F2F2;strokeColor=#444444;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="145" y="900" width="270" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="save_btn" value="Save to My Activity" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F2F2F2;strokeColor=#444444;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="430" y="900" width="240" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="footer" value="About   Accessibility   Privacy   Contact" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#999999;strokeWidth=1.2;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;spacing=8;align=center;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="80" y="985" width="665" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="ann1" value="&lt;b&gt;1&lt;/b&gt;&lt;br/&gt;User enters a waste item" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#888888;dashed=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="0" y="385" width="105" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="ann1e" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.2;strokeColor=#777777;dashed=1;" edge="1" parent="1" source="ann1" target="search_input">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ann2" value="&lt;b&gt;2&lt;/b&gt;&lt;br/&gt;Vue dynamically fetches and displays matching data" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#888888;dashed=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="720" y="450" width="100" height="76" as="geometry"/>
+        </mxCell>
+        <mxCell id="ann2e" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.2;strokeColor=#777777;dashed=1;" edge="1" parent="1" source="ann2" target="dynamic_note">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ann3" value="&lt;b&gt;3&lt;/b&gt;&lt;br/&gt;Result changes for each searched item" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#888888;dashed=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="720" y="670" width="100" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="ann3e" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.2;strokeColor=#777777;dashed=1;" edge="1" parent="1" source="ann3" target="result_card">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

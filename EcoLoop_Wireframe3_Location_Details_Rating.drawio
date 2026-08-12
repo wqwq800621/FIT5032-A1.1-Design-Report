@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" modified="2026-08-12T19:58:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="wireframe-c3" name="Wireframe 3 - Location Details &amp; Rating">
+    <mxGraphModel dx="1000" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="report_title" value="&lt;b&gt;Wireframe 3: Location Details &amp; Rating&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:12px;'&gt;BR (C.3): Rating&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="55" y="30" width="715" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="browser" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="55" y="100" width="715" height="950" as="geometry"/>
+        </mxCell>
+        <mxCell id="chrome" value="○  ○  ○     https://ecoloop.example/location/clayton-recycling-centre" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F4F4;strokeColor=#B0B0B0;strokeWidth=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#555555;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="70" y="115" width="685" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="logo" value="&lt;b&gt;EcoLoop Melbourne&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;spacing=8;fontSize=16;align=center;" vertex="1" parent="1">
+          <mxGeometry x="80" y="165" width="175" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="nav" value="&lt;b&gt;Home&lt;/b&gt;     &lt;b&gt;Recycling Guide&lt;/b&gt;     &lt;b&gt;Find Locations&lt;/b&gt;     &lt;b&gt;Resources&lt;/b&gt;     &lt;b&gt;My Account&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#999999;strokeWidth=1.2;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;spacing=8;align=center;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="270" y="165" width="475" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="page_title" value="&lt;b&gt;Clayton Recycling Centre&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontSize=23;" vertex="1" parent="1">
+          <mxGeometry x="100" y="235" width="440" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="avg_rating" value="&lt;b&gt;4.6 / 5&lt;/b&gt;&lt;br/&gt;128 ratings" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F2F2F2;strokeColor=#444444;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="565" y="235" width="130" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="location_info" value="&lt;b&gt;Location Information&lt;/b&gt;&lt;br/&gt;Address: Example Rd, Clayton VIC 3168&lt;br/&gt;Opening hours: 8:00 AM – 5:00 PM&lt;br/&gt;Distance: 1.2 km" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#999999;strokeWidth=1.2;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;spacing=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="100" y="305" width="595" height="92" as="geometry"/>
+        </mxCell>
+        <mxCell id="accepted" value="&lt;b&gt;Accepted Materials&lt;/b&gt;&lt;br/&gt;Batteries • E-waste • Small appliances • Cardboard" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#999999;strokeWidth=1.2;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;spacing=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="100" y="410" width="595" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="directions" value="Get Directions" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F2F2F2;strokeColor=#444444;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="100" y="490" width="180" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="save" value="Save Location" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F2F2F2;strokeColor=#444444;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="295" y="490" width="180" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="back" value="Back to Map" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F2F2F2;strokeColor=#444444;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="490" y="490" width="205" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="rating_summary" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="100" y="555" width="285" height="225" as="geometry"/>
+        </mxCell>
+        <mxCell id="rating_summary_title" value="&lt;b&gt;Rating Summary&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="120" y="570" width="245" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="score_big" value="&lt;b&gt;4.6&lt;/b&gt;&lt;br/&gt;★★★★★&lt;br/&gt;&lt;span style='font-size:11px;'&gt;Based on 128 ratings&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontSize=18;align=center;" vertex="1" parent="1">
+          <mxGeometry x="120" y="610" width="120" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="dist" value="5 ★  █████████  82&lt;br/&gt;4 ★  █████      28&lt;br/&gt;3 ★  ██         10&lt;br/&gt;2 ★  █           5&lt;br/&gt;1 ★  █           3" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="250" y="610" width="115" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="summary_note" value="Average score updates when users submit new ratings." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#999999;strokeWidth=1.2;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;spacing=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="120" y="725" width="245" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="rate_panel" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="410" y="555" width="285" height="225" as="geometry"/>
+        </mxCell>
+        <mxCell id="rate_title" value="&lt;b&gt;Rate This Location&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="430" y="570" width="245" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="stars_label" value="Select your rating:" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="430" y="615" width="120" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="stars" value="☆   ☆   ☆   ☆   ☆" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#888888;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontSize=24;" vertex="1" parent="1">
+          <mxGeometry x="430" y="645" width="245" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="comment" value="Optional comment..." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1.5;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;spacing=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="430" y="700" width="245" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="submit_rating" value="Submit Rating" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F2F2F2;strokeColor=#444444;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="430" y="748" width="245" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="reviews_title" value="&lt;b&gt;Recent Ratings&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="100" y="810" width="595" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="review1" value="&lt;b&gt;★★★★★  5/5&lt;/b&gt;&lt;br/&gt;“Easy to find and accepts batteries.”" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#999999;strokeWidth=1.2;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;spacing=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="100" y="850" width="285" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="review2" value="&lt;b&gt;★★★★☆  4/5&lt;/b&gt;&lt;br/&gt;“Clear instructions and helpful staff.”" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#999999;strokeWidth=1.2;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;spacing=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="410" y="850" width="285" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="footer" value="About   Accessibility   Privacy   Contact" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#999999;strokeWidth=1.2;align=left;verticalAlign=middle;fontFamily=Arial;fontColor=#222222;spacing=8;align=center;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="80" y="985" width="665" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="ann1" value="&lt;b&gt;1&lt;/b&gt;&lt;br/&gt;Users see the aggregated average rating" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#888888;dashed=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="0" y="245" width="92" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="ann1e" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.2;strokeColor=#777777;dashed=1;" edge="1" parent="1" source="ann1" target="avg_rating">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ann2" value="&lt;b&gt;2&lt;/b&gt;&lt;br/&gt;Rating distribution shows all user scores" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#888888;dashed=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="0" y="620" width="92" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="ann2e" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.2;strokeColor=#777777;dashed=1;" edge="1" parent="1" source="ann2" target="rating_summary">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ann3" value="&lt;b&gt;3&lt;/b&gt;&lt;br/&gt;User selects 1–5 stars and submits a rating" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#888888;dashed=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="710" y="640" width="105" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="ann3e" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.2;strokeColor=#777777;dashed=1;" edge="1" parent="1" source="ann3" target="stars">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ann4" value="&lt;b&gt;4&lt;/b&gt;&lt;br/&gt;Average rating updates after submission" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#888888;dashed=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="710" y="745" width="105" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="ann4e" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.2;strokeColor=#777777;dashed=1;" edge="1" parent="1" source="ann4" target="submit_rating">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

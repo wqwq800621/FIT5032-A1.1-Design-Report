@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" modified="2026-08-12T18:55:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="ecoloop-pastel" name="EcoLoop Melbourne Sitemap">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="&lt;div style='font-size:29px;font-weight:700;color:#111111;'&gt;EcoLoop Melbourne Sitemap&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="430" y="20" width="800" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="rootcard" value="&lt;div style='font-size:22px;font-weight:700;color:#FFFFFF;'&gt;EcoLoop Melbourne&lt;/div&gt;&lt;div style='font-size:13px;color:#FFFFFF;margin-top:8px;'&gt;Promoting waste reduction, recycling and the circular economy in Melbourne&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E7D32;strokeColor=#1B5E20;strokeWidth=2;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="610" y="80" width="430" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="root_j" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="824" y="195" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="root_to_j" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="rootcard" target="root_j">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="topj_0" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="125.0" y="195" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="topj_1" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="350.0" y="195" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="topj_2" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="575.0" y="195" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="topj_3" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="800.0" y="195" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="topj_4" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="1025.0" y="195" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="topj_5" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="1250.0" y="195" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="topj_6" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="1475.0" y="195" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="topline_0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="topj_0" target="topj_1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="topline_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="topj_1" target="topj_2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="topline_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="topj_2" target="topj_3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="topline_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="topj_3" target="topj_4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="topline_4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="topj_4" target="topj_5">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="topline_5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="topj_5" target="topj_6">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="root_center" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="root_j" target="topj_3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="home_num" value="&lt;b&gt;1&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFFFFF;strokeColor=#7CB342;strokeWidth=2;fontColor=#2E7D32;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="105" y="205" width="40" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="home_top_num" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="topj_0" target="home_num">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="home_main" value="&lt;div style='font-size:28px;line-height:30px;color:#2E7D32;font-weight:700;'&gt;⌂&lt;/div&gt;&lt;div style='font-size:17px;font-weight:700;color:#2E7D32;margin-top:5px;'&gt;Home&lt;/div&gt;&lt;div style='font-size:12px;color:#222222;margin-top:10px;line-height:17px;'&gt;Quick access to key recycling and sustainability services&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F8E9;strokeColor=#7CB342;strokeWidth=2;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="30" y="250" width="190" height="185" as="geometry"/>
+        </mxCell>
+        <mxCell id="home_num_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="home_num" target="home_main">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="home_trunk_1" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="32" y="520.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="home_child_1" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;1.1&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Quick Search&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F8E9;strokeColor=#7CB342;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="490" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="home_branch_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="home_trunk_1" target="home_child_1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="home_trunk_2" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="32" y="606.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="home_child_2" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;1.2&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Featured Recycling Information&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F8E9;strokeColor=#7CB342;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="576" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="home_branch_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="home_trunk_2" target="home_child_2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="home_trunk_3" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="32" y="692.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="home_child_3" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;1.3&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Sustainability Highlights&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F8E9;strokeColor=#7CB342;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="662" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="home_branch_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="home_trunk_3" target="home_child_3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="home_main_trunk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="home_main" target="home_trunk_1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="home_trunkline_0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="home_trunk_1" target="home_trunk_2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="home_trunkline_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="home_trunk_2" target="home_trunk_3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="guide_num" value="&lt;b&gt;2&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFFFFF;strokeColor=#5B9BD5;strokeWidth=2;fontColor=#1E5D99;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="330" y="205" width="40" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="guide_top_num" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="topj_1" target="guide_num">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="guide_main" value="&lt;div style='font-size:28px;line-height:30px;color:#1E5D99;font-weight:700;'&gt;♻&lt;/div&gt;&lt;div style='font-size:17px;font-weight:700;color:#1E5D99;margin-top:5px;'&gt;Recycling Guide&lt;/div&gt;&lt;div style='font-size:12px;color:#222222;margin-top:10px;line-height:17px;'&gt;Helps users identify how waste should be reused, recycled or disposed of&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF5FF;strokeColor=#5B9BD5;strokeWidth=2;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="255" y="250" width="190" height="185" as="geometry"/>
+        </mxCell>
+        <mxCell id="guide_num_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="guide_num" target="guide_main">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="guide_trunk_1" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="257" y="520.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="guide_child_1" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;2.1&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Search Waste Item&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF5FF;strokeColor=#5B9BD5;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="265" y="490" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="guide_branch_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="guide_trunk_1" target="guide_child_1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="guide_trunk_2" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="257" y="606.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="guide_child_2" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;2.2&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Waste Categories&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF5FF;strokeColor=#5B9BD5;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="265" y="576" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="guide_branch_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="guide_trunk_2" target="guide_child_2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="guide_trunk_3" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="257" y="692.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="guide_child_3" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;2.3&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Disposal Instructions&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDF5FF;strokeColor=#5B9BD5;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="265" y="662" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="guide_branch_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="guide_trunk_3" target="guide_child_3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="guide_main_trunk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="guide_main" target="guide_trunk_1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="guide_trunkline_0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="guide_trunk_1" target="guide_trunk_2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="guide_trunkline_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="guide_trunk_2" target="guide_trunk_3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="locations_num" value="&lt;b&gt;3&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFFFFF;strokeColor=#46B8B0;strokeWidth=2;fontColor=#157E78;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="555" y="205" width="40" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="locations_top_num" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="topj_2" target="locations_num">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="locations_main" value="&lt;div style='font-size:28px;line-height:30px;color:#157E78;font-weight:700;'&gt;●&lt;/div&gt;&lt;div style='font-size:17px;font-weight:700;color:#157E78;margin-top:5px;'&gt;Find Locations&lt;/div&gt;&lt;div style='font-size:12px;color:#222222;margin-top:10px;line-height:17px;'&gt;Find nearby recycling, donation and reuse locations&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF8F7;strokeColor=#46B8B0;strokeWidth=2;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="480" y="250" width="190" height="185" as="geometry"/>
+        </mxCell>
+        <mxCell id="locations_num_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="locations_num" target="locations_main">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="locations_trunk_1" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="482" y="520.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="locations_child_1" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;3.1&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Map View&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF8F7;strokeColor=#46B8B0;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="490" y="490" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="locations_branch_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="locations_trunk_1" target="locations_child_1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="locations_trunk_2" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="482" y="606.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="locations_child_2" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;3.2&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Search by Suburb / Postcode&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF8F7;strokeColor=#46B8B0;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="490" y="576" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="locations_branch_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="locations_trunk_2" target="locations_child_2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="locations_trunk_3" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="482" y="692.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="locations_child_3" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;3.3&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Location Details&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF8F7;strokeColor=#46B8B0;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="490" y="662" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="locations_branch_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="locations_trunk_3" target="locations_child_3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="locations_main_trunk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="locations_main" target="locations_trunk_1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="locations_trunkline_0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="locations_trunk_1" target="locations_trunk_2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="locations_trunkline_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="locations_trunk_2" target="locations_trunk_3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="reuse_num" value="&lt;b&gt;4&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFFFFF;strokeColor=#9A72C7;strokeWidth=2;fontColor=#663399;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="780" y="205" width="40" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="reuse_top_num" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="topj_3" target="reuse_num">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="reuse_main" value="&lt;div style='font-size:28px;line-height:30px;color:#663399;font-weight:700;'&gt;↻&lt;/div&gt;&lt;div style='font-size:15px;font-weight:700;color:#663399;margin-top:5px;'&gt;Reuse &amp; Circular Economy&lt;/div&gt;&lt;div style='font-size:12px;color:#222222;margin-top:10px;line-height:17px;'&gt;Encourages repair, donation and reuse before disposal&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5EEFB;strokeColor=#9A72C7;strokeWidth=2;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="705" y="250" width="190" height="185" as="geometry"/>
+        </mxCell>
+        <mxCell id="reuse_num_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="reuse_num" target="reuse_main">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="reuse_trunk_1" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="707" y="520.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="reuse_child_1" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;4.1&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Repair&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5EEFB;strokeColor=#9A72C7;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="715" y="490" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="reuse_branch_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="reuse_trunk_1" target="reuse_child_1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="reuse_trunk_2" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="707" y="606.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="reuse_child_2" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;4.2&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Donate&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5EEFB;strokeColor=#9A72C7;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="715" y="576" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="reuse_branch_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="reuse_trunk_2" target="reuse_child_2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="reuse_trunk_3" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="707" y="692.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="reuse_child_3" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;4.3&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Reuse&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5EEFB;strokeColor=#9A72C7;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="715" y="662" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="reuse_branch_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="reuse_trunk_3" target="reuse_child_3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="reuse_main_trunk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="reuse_main" target="reuse_trunk_1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="reuse_trunkline_0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="reuse_trunk_1" target="reuse_trunk_2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="reuse_trunkline_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="reuse_trunk_2" target="reuse_trunk_3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="resources_num" value="&lt;b&gt;5&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFFFFF;strokeColor=#E5B33C;strokeWidth=2;fontColor=#B07A00;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="1005" y="205" width="40" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="resources_top_num" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="topj_4" target="resources_num">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="resources_main" value="&lt;div style='font-size:28px;line-height:30px;color:#B07A00;font-weight:700;'&gt;▤&lt;/div&gt;&lt;div style='font-size:17px;font-weight:700;color:#B07A00;margin-top:5px;'&gt;Resources&lt;/div&gt;&lt;div style='font-size:12px;color:#222222;margin-top:10px;line-height:17px;'&gt;Educational information about recycling and the circular economy&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF9E8;strokeColor=#E5B33C;strokeWidth=2;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="930" y="250" width="190" height="185" as="geometry"/>
+        </mxCell>
+        <mxCell id="resources_num_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="resources_num" target="resources_main">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="resources_trunk_1" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="932" y="520.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="resources_child_1" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;5.1&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Recycling Tips&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF9E8;strokeColor=#E5B33C;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="940" y="490" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="resources_branch_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="resources_trunk_1" target="resources_child_1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="resources_trunk_2" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="932" y="606.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="resources_child_2" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;5.2&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Circular Economy&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF9E8;strokeColor=#E5B33C;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="940" y="576" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="resources_branch_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="resources_trunk_2" target="resources_child_2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="resources_trunk_3" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="932" y="692.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="resources_child_3" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;5.3&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;FAQs&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF9E8;strokeColor=#E5B33C;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="940" y="662" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="resources_branch_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="resources_trunk_3" target="resources_child_3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="resources_main_trunk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="resources_main" target="resources_trunk_1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="resources_trunkline_0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="resources_trunk_1" target="resources_trunk_2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="resources_trunkline_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="resources_trunk_2" target="resources_trunk_3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_num" value="&lt;b&gt;6&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFFFFF;strokeColor=#E07AA0;strokeWidth=2;fontColor=#C13C73;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="205" width="40" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_top_num" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="topj_5" target="account_num">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_main" value="&lt;div style='font-size:28px;line-height:30px;color:#C13C73;font-weight:700;'&gt;●&lt;/div&gt;&lt;div style='font-size:17px;font-weight:700;color:#C13C73;margin-top:5px;'&gt;My Account&lt;/div&gt;&lt;div style='font-size:12px;color:#222222;margin-top:10px;line-height:17px;'&gt;Manage profile and personalised activities&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEFF5;strokeColor=#E07AA0;strokeWidth=2;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1155" y="250" width="190" height="185" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_num_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="account_num" target="account_main">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_trunk_1" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="1157" y="520.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_child_1" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;6.1&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Sign Up&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEFF5;strokeColor=#E07AA0;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="1165" y="490" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_branch_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="account_trunk_1" target="account_child_1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_trunk_2" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="1157" y="606.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_child_2" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;6.2&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Login&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEFF5;strokeColor=#E07AA0;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="1165" y="576" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_branch_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="account_trunk_2" target="account_child_2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_trunk_3" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="1157" y="692.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_child_3" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;6.3&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Profile&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEFF5;strokeColor=#E07AA0;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="1165" y="662" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_branch_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="account_trunk_3" target="account_child_3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_trunk_4" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="1157" y="778.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_child_4" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;6.4&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;My Activity&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEFF5;strokeColor=#E07AA0;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="1165" y="748" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_branch_4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="account_trunk_4" target="account_child_4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_main_trunk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="account_main" target="account_trunk_1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_trunkline_0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="account_trunk_1" target="account_trunk_2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_trunkline_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="account_trunk_2" target="account_trunk_3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="account_trunkline_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="account_trunk_3" target="account_trunk_4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_num" value="&lt;b&gt;7&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFFFFF;strokeColor=#EC7B68;strokeWidth=2;fontColor=#C7422F;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="1455" y="205" width="40" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_top_num" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="topj_6" target="admin_num">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_main" value="&lt;div style='font-size:28px;line-height:30px;color:#C7422F;font-weight:700;'&gt;◆&lt;/div&gt;&lt;div style='font-size:17px;font-weight:700;color:#C7422F;margin-top:5px;'&gt;Admin Portal&lt;/div&gt;&lt;div style='font-size:12px;color:#222222;margin-top:10px;line-height:17px;'&gt;Authorised staff only – manages content, users and statistics&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF0EC;strokeColor=#EC7B68;strokeWidth=2;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1380" y="250" width="190" height="185" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_num_main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="admin_num" target="admin_main">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_trunk_1" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="1382" y="520.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_child_1" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;7.1&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Dashboard&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF0EC;strokeColor=#EC7B68;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="1390" y="490" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_branch_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="admin_trunk_1" target="admin_child_1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_trunk_2" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="1382" y="606.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_child_2" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;7.2&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Manage Recycling Information&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF0EC;strokeColor=#EC7B68;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="1390" y="576" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_branch_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="admin_trunk_2" target="admin_child_2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_trunk_3" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="1382" y="692.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_child_3" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;7.3&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Manage Locations&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF0EC;strokeColor=#EC7B68;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="1390" y="662" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_branch_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="admin_trunk_3" target="admin_child_3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_trunk_4" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="1382" y="778.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_child_4" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;7.4&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;Manage Users&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF0EC;strokeColor=#EC7B68;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="1390" y="748" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_branch_4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="admin_trunk_4" target="admin_child_4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_trunk_5" value="" style="ellipse;html=1;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="1382" y="864.0" width="1" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_child_5" value="&lt;div style='font-size:12px;font-weight:700;color:#333333;'&gt;7.5&lt;/div&gt;&lt;div style='font-size:12px;margin-top:5px;color:#222222;'&gt;View Statistics&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF0EC;strokeColor=#EC7B68;strokeWidth=1.5;shadow=0;align=center;verticalAlign=middle;fontFamily=Arial;spacing=5;" vertex="1" parent="1">
+          <mxGeometry x="1390" y="834" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_branch_5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="admin_trunk_5" target="admin_child_5">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_main_trunk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="admin_main" target="admin_trunk_1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_trunkline_0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="admin_trunk_1" target="admin_trunk_2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_trunkline_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="admin_trunk_2" target="admin_trunk_3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_trunkline_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="admin_trunk_3" target="admin_trunk_4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin_trunkline_3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.6;strokeColor=#333333;" edge="1" parent="1" source="admin_trunk_4" target="admin_trunk_5">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="footer" value="&lt;div style='font-size:10px;color:#777777;'&gt;EcoLoop Melbourne • Sitemap&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="580" y="1040" width="500" height="22" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
